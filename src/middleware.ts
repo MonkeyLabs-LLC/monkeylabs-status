@@ -22,9 +22,6 @@ function isNoStorePath(path: string): boolean {
 export const onRequest = defineMiddleware(async ({ request, locals, url, cookies, redirect }, next) => {
   try {
     const host = request.headers.get('host') || 'localhost';
-    if (host.split(':')[0].toLowerCase() === 'status.bananalabs.gg') {
-        return new Response('Not found', { status: 404 });
-    }
     let scope = resolveScope(host);
     // DEV-ONLY: preview any configured brand locally via ?scope=<scope id>
     // (real deploys pick the brand from the Host header). Persisted in a cookie so
