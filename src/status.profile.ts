@@ -57,7 +57,7 @@ export const STATUS_PROFILE = defineStatusProfile({
   branding: {
     company: 'Monkey Labs',
     legal: '© 2026 Monkey Labs LLC',
-    footerDomains: ['monkeylabs.gg', 'sessions.gg', 'bananalabs.gg'],
+    footerDomains: ['monkeylabs.gg', 'sessions.gg'],
     supportEmail: 'hello@monkeylabs.gg',
     themeStorageKey: 'ml-status-theme',
     scopes: [
@@ -73,12 +73,6 @@ export const STATUS_PROFILE = defineStatusProfile({
         host: 'status.sessions.gg',
         wordmark: 'Sessions',
         logo: '/brand/sessions.png',
-      },
-      {
-        id: 'bananalabs',
-        host: 'status.bananalabs.gg',
-        wordmark: 'Banana Labs',
-        logo: '/brand/bananalabs.png',
       },
     ],
   },
